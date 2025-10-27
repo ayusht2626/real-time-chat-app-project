@@ -37,7 +37,7 @@ real-time-chat-app/
 
 ⚙️ Installation Steps
 1️⃣ Clone or download the repository
-git clone https://github.com/your-username/real-time-chat-app.git
+git clone https://github.com/ayusht2626/real-time-chat-app-project
 cd real-time-chat-app
 
 2️⃣ Install backend dependencies
@@ -118,4 +118,4 @@ Add a screenshot of your UI here once your app is running.
 
 Ayush Tuptewar
 📧 tuptewarayush@gmail.com
-💼 https://www.linkedin.com/in/ayush-tuptewar-b9a87b372/
+💼 https://github.com/ayusht2626
