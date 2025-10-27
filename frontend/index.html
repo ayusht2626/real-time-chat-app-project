@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Real-Time Chat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-br from-blue-100 to-indigo-200">
+
+  <div class="bg-white rounded-2xl shadow-2xl p-8 w-96">
+    <h1 class="text-2xl font-bold text-center mb-6">💬 Login to Chat</h1>
+
+    <form id="loginForm" class="space-y-4">
+      <div>
+        <label class="block text-gray-700 font-semibold">Gmail</label>
+        <input type="email" id="email" class="w-full border rounded-lg px-3 py-2 mt-1 focus:outline-none focus:ring-2 focus:ring-blue-400" placeholder="Enter your Gmail" required>
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-semibold">Username</label>
+        <input type="text" id="username" class="w-full border rounded-lg px-3 py-2 mt-1 focus:outline-none focus:ring-2 focus:ring-blue-400" placeholder="Enter your name" required>
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-semibold">Password</label>
+        <input type="password" id="password" class="w-full border rounded-lg px-3 py-2 mt-1 focus:outline-none focus:ring-2 focus:ring-blue-400" placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="w-full bg-blue-500 text-white py-2 rounded-lg font-semibold hover:bg-blue-600 transition">Login</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const email = document.getElementById("email").value;
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      // ✅ Simple frontend validation
+      if (!email.includes("@gmail.com")) {
+        alert("Please enter a valid Gmail address");
+        return;
+      }
+
+      // Save login data in browser (localStorage for now)
+      localStorage.setItem("chatUser", JSON.stringify({ email, username }));
+
+      // Redirect to chat page
+      window.location.href = "chat.html";
+    });
+  </script>
+
+</body>
+</html>
